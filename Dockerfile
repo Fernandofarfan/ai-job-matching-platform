@@ -1,5 +1,5 @@
 # Usa una imagen oficial de Python que ya tiene Playwright y sus dependencias listas
-FROM mcr.microsoft.com/playwright/python:v1.65.2-noble@sha256:38dd67fc654b56b3cba611e4c8eb71cd33750e1cd29eea2a5dc00b484817a75f
+FROM mcr.microsoft.com/playwright/python:v1.66.0-noble@sha256:3bf4f79ee1a783259b966e0b6f5ec2275c50090afdcb08b12bb4cc03d53396d0
 
 # Establece el directorio de trabajo
 WORKDIR /app
